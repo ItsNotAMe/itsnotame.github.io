@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.miyomu.miyomu",
+      "sha256_cert_fingerprints": [
+        "59:30:F2:79:E4:AB:AD:68:1C:CB:BC:71:1E:F0:D3:FC:FE:96:88:F5:E3:3D:B7:8F:3F:80:68:5B:FB:AD:29:43"
+      ]
+    }
+  }
+]
